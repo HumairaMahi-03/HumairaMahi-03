@@ -24,19 +24,16 @@
 
 ## 📊 Data Science & ML
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn,jupyter&perline=8"/>
+<img src="https://skillicons.dev/icons?i=py,sklearn&perline=8"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
 ---
-## 📊 GitHub Statistics
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HumairaMahi-03&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HumairaMahi-03&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
 
----
+
 
 ## 🔥 GitHub Streak
 <p align="center">
@@ -45,10 +42,6 @@
 
 ---
 
-## 🏆 GitHub Trophies
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=HumairaMahi-03&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
 ---
 
 ## 📈 Contribution Graph
