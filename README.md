@@ -30,7 +30,6 @@
 </p>
 
 ---
-
 ## 📊 GitHub Statistics
 <p align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=HumairaMahi-03&show_icons=true&theme=tokyonight&hide_border=true"/>
@@ -50,7 +49,6 @@
 <p align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=HumairaMahi-03&theme=tokyonight&no-frame=true&row=1&column=6"/>
 </p>
-
 ---
 
 ## 📈 Contribution Graph
